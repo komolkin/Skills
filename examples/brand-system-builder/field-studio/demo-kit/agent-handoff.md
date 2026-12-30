@@ -1,0 +1,3 @@
+# Field Studio project guidance (generated output)
+
+For product UI, read the approved entries in ../source/decisions.json and reuse the selectors and aliases in ../source/tokens.css. Use .surface for settings and utility panels; use .feature-card only for featured content. Use .action-primary for one clear product action and .action-secondary for alternatives. Maintain keyboard focus and responsive actions. Short neutral copy is an observed pattern, not yet a formally approved rule. The autumn campaign is historical: do not infer a current campaign palette. Ask the steward for missing font or motion decisions. Keep changes in draft until approved. Verify a new surface against R-01 through R-05 before handoff.

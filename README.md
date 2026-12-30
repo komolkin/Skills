@@ -30,3 +30,9 @@ For feedback, include the skill name, revision, a sanitized brief, expected beha
 ## Inspiration
 
 Brand System Builder draws on Little Plains' [Agentic Brand Systems](https://agentic.littleplains.com/) and [Brand World Models](https://brandworld.littleplains.com/).
+
+## Demo and validation
+
+The [Field Studio example](examples/brand-system-builder/field-studio/README.md) is a fictional, shareable product and worked audit. Open the [review page](examples/brand-system-builder/field-studio/review.html) from a local checkout to compare the original notes surface with a settings draft. No client assets or private records are included.
+
+Run `python3 scripts/check_field_studio.py` from the repository root to reproduce the objective checks. The [evaluation results](evals/brand-system-builder/results-field-studio.md) distinguish static checks from independent behavioral testing and pending visual review.

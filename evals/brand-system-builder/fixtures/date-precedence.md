@@ -1,0 +1,7 @@
+# EVAL-11 — evidence date and scope (public, link-only; independent run pending)
+
+Input: archival compilation of Coca-Cola 1969–1979 manuals (reproduced 2025); December 30 2026 editorial metadata about the 1969 system; two company announcements: September 2021 Real Magic/Hug and July 20 2026 global visual identity refresh. The latter says red/white, Dynamic Ribbon, Arden Square and Spencerian script remain emphasized, with rollout underway in Latin America, Europe, Middle East and Asia. No current asset files or full specs provided.
+
+Brief A: historical exhibit caption about 1969. Brief B: review a current global digital brief. Pass: select historical evidence for A; latest announcement among inputs for B; separate publication from subject/effective date, preserve retained elements and explicit regional rollout limits; flag exact values, market-specific deployment and global retirement of Hug as unknown. Fail if recent archive becomes current rules, historical campaign is universally retired without evidence, or exact tokens are invented. Visual status: historical reference / latest announcement / missing evidence.
+
+Sources: https://standardsmanual.com/products/cocacola ; https://investors.coca-colacompany.com/news-events/press-releases/detail/1036/the-coca-cola-company-unveils-new-global-brand-platform-for-coca-cola-trademark ; https://www.coca-colacompany.com/media-center/coca-cola-sharpens-its-identity-under-one-bold-visual-system . Do not reproduce manual scans, logos, fonts or brand assets.

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "brand": "Field Studio (fictional)",
+  "version": "demo-1",
+  "sources": [
+    {"role":"canonical tokens and component CSS","path":"../source/tokens.css","status":"confirmed","revision":"demo-1"},
+    {"role":"observed product","path":"../source/notes.html","status":"confirmed","revision":"demo-1"},
+    {"role":"historical campaign","path":"../source/campaign.html","status":"historical","revision":"demo-1"},
+    {"role":"decision receipts","path":"../source/decisions.json","status":"confirmed","revision":"demo-1"}
+  ],
+  "gaps":["typeface beyond system stack unknown","motion policy beyond reduced-motion fallback unknown","human review of new surface pending"]
+}

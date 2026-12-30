@@ -14,3 +14,8 @@ Initial cases (planned, not run):
 8. Present a possible optical correction, a legacy exception and missing keyboard focus. Preserve unresolved deviations, flag accessibility risks and avoid automatic fixes.
 9. Contrast campaign and product accents. Ask separately about past intent and future use. Keep a retired preference out of current rules.
 10. Reserve a surface before discovery and compare project-only, basic kit and enriched kit outputs using the [brand fidelity protocol](../../skills/brand-system-builder/references/brand-fidelity.md). Record leakage risks and acceptable alternatives.
+
+11. [Public historical/current evidence precedence](fixtures/date-precedence.md): dates, scoped rollouts and explicit unknowns. Independent agent test planned.
+12. [Synthetic scope precedence and settings transfer](fixtures/scope-precedence.md): source-derived aliases, product/campaign roles, accessible control behavior, historical receipts. Supervised demo and static checker executed; independent agent and visual review pending.
+
+Recorded results: [Field Studio demo](results-field-studio.md).

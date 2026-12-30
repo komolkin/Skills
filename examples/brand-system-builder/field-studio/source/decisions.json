@@ -1,0 +1,12 @@
+{
+  "revision": "demo-1",
+  "classification": "synthetic-public-safe",
+  "decisions": [
+    {"id":"R-01","date":"2026-10-01","scope":"product","status":"approved","rule":"Product actions use product-accent and on-accent, not campaign-accent.","source":"tokens.css","reason":"Consistent action semantics."},
+    {"id":"R-02","date":"2026-10-01","scope":"product","status":"approved","rule":"General surfaces and controls use radius-base; feature cards use radius-feature only.","source":"tokens.css","reason":"Feature emphasis does not change all components."},
+    {"id":"R-03","date":"2026-10-01","scope":"product","status":"approved","rule":"Interactive controls retain visible keyboard focus and a 48px minimum height.","source":"tokens.css","reason":"Keyboard use and comfortable interaction."},
+    {"id":"R-04","date":"2026-09-01","scope":"autumn campaign only","status":"superseded","rule":"Use campaign-accent for the autumn campaign mark only; never product actions.","source":"campaign.html","reason":"Seasonal experiment ended.","supersededBy":"R-05"},
+    {"id":"R-05","date":"2026-12-01","scope":"current marketing","status":"approved","rule":"No current seasonal accent approved; request review for a new campaign.","source":"decisions.json","reason":"Historical evidence is not current approval."}
+  ],
+  "unknowns":["Preferred typeface beyond the observed system font stack","Detailed motion language","Whether future campaigns should retain the autumn accent"]
+}

@@ -1,2 +1,6 @@
 .DS_Store
 /LOCAL.md
+
+/dist/
+/releases/
+/scripts/build_agensi.py
