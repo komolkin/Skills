@@ -1,3 +1,5 @@
+![White Skills lettering on a bright pink background](assets/skills.png)
+
 # Skills
 
 A collection of AI agent skills for design work. Each folder under [skills](skills) is a self-contained skill you can use independently.
