@@ -1,4 +1,4 @@
-![White Skills lettering on a bright pink background](assets/skills.png)
+![Bright pink Skills logo in thorn-like lettering on a dark gray background](assets/skills.png)
 
 # Skills
 
